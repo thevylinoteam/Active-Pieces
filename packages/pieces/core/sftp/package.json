@@ -6,11 +6,11 @@
   "dependencies": {
     "@activepieces/pieces-common": "workspace:*",
     "@activepieces/pieces-framework": "workspace:*",
-    "basic-ftp": "6.2.1",
+    "basic-ftp": "6.2.4",
     "dayjs": "1.11.9",
     "ssh2": "1.16.0",
     "ssh2-sftp-client": "9.1.0",
-    "zod": "4.3.6",
+    "zod": "4.6.6",
     "@activepieces/core-piece-types": "workspace:*",
     "@activepieces/core-utils": "workspace:*"
   },
